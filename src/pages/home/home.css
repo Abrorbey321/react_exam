@@ -1,0 +1,303 @@
+.service-page {
+  width: 100%;
+  padding: 60px 0;
+  background: #3e3e3e;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  color: white;
+  font-family: Arial, sans-serif;
+}
+
+.service-title {
+  font-size: 38px;
+  text-align: left;
+  width: 80%;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+.service-title span {
+  color: #ff3a6e;
+}
+
+
+.service-subtitle {
+  width: 80%;
+  margin-bottom: 40px;
+  line-height: 1.4;
+  max-width: 380px;
+  font-size: 14px !important;
+}
+.service-card1 {
+  width: 80%;
+  height: 50vh;
+  background: white;
+  color: black;
+  padding: 40px;
+  line-height: 30px;
+  margin-bottom: 40px;
+  border-radius: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+/* --- CARD --- */
+.service-card {
+  width: 80%;
+  height: 70vh;
+  background: white;
+  color: black;
+  padding: 40px;
+  line-height: 50px;
+  margin-bottom: 40px;
+  border-radius: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.service-card2 {
+  width: 80%;
+  height: 90vh;
+  background: white;
+  color: black;
+  padding: 40px;
+  line-height: 50px;
+  margin-bottom: 40px;
+  border-radius: 16px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.service-left h3 {
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.service-left h3 span {
+  color: #ff3a6e;
+  font-weight: 700;
+}
+
+.service-list {
+  display: flex;
+  gap: 60px;
+}
+
+.service-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.service-list li {
+  margin-bottom: 12px;
+  font-size: 16px;
+  color: #333;
+}
+
+/* --- 3 column list --- */
+.three-col {
+  display: flex;
+  gap: 50px;
+}
+
+/* Image */
+.service-right img {
+  width: 200px;
+  height: auto;
+}
+
+.service-page {
+  width: 100%;
+  padding: 40px 0 60px;
+  background: #3b3b3b;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.service-card {
+  width: 80%;
+  background: white;
+  border-radius: 18px;
+  padding: 40px;
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 40px;
+  color: #222;
+}
+
+.service-left h3 {
+  font-size: 30px;
+  margin-bottom: 25px;
+}
+
+.service-left h3 span {
+  color: #ff3a6e;
+  font-weight: 700;
+}
+
+.service-list {
+  display: flex;
+  gap: 60px;
+}
+
+.three-col {
+  display: flex;
+  gap: 60px;
+}
+
+.two-col {
+  display: flex;
+  gap: 80px;
+}
+
+.single-list {
+  list-style: none;
+  padding: 0;
+}
+
+ul {
+  list-style: none;
+  padding: 0;
+}
+
+li {
+  font-size: 16px;
+  margin-bottom: 12px;
+}
+
+.service-right img {
+  width: 220px;
+  height: auto;
+}
+/* ============================
+   1024px (Laptop)
+============================= */
+@media (max-width: 1024px) {
+
+  .service-title {
+    font-size: 32px;
+  }
+
+  .service-card,
+  .service-card1,
+  .service-card2 {
+    padding: 30px;
+  }
+
+  .service-left h3 {
+    font-size: 26px;
+  }
+
+  .service-list {
+    gap: 40px;
+  }
+
+  .three-col {
+    gap: 40px;
+  }
+
+  .service-right img {
+    width: 180px;
+  }
+}
+
+
+
+/* ============================
+   780px (Tablet)
+============================= */
+@media (max-width: 780px) {
+
+  .service-title {
+    text-align: center;
+    width: 90%;
+    font-size: 28px;
+  }
+
+  .service-subtitle {
+    text-align: center;
+    width: 90%;
+  }
+
+  /* Card layout becomes column */
+  .service-card,
+  .service-card1,
+  .service-card2 {
+    flex-direction: column;
+    height: auto;
+    text-align: center;
+    gap: 25px;
+  }
+
+  .service-left h3 {
+    font-size: 24px;
+  }
+
+  .service-list {
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+  }
+
+  .three-col,
+  .two-col {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .service-right img {
+    width: 160px;
+    margin-top: 20px;
+  }
+}
+
+
+
+/* ============================
+   420px (Mobile)
+============================= */
+@media (max-width: 420px) {
+
+  .service-title {
+    font-size: 24px;
+    width: 92%;
+  }
+
+  .service-subtitle {
+    width: 92%;
+    font-size: 13px !important;
+    text-align: center;
+  }
+
+  .service-card,
+  .service-card1,
+  .service-card2 {
+    width: 92%;
+    padding: 20px;
+    border-radius: 14px;
+  }
+
+  .service-left h3 {
+    font-size: 20px;
+  }
+
+  ul li {
+    font-size: 14px;
+  }
+
+  .service-list {
+    gap: 10px;
+  }
+
+  .three-col,
+  .two-col {
+    gap: 10px;
+  }
+
+  .service-right img {
+    width: 130px;
+  }
+}

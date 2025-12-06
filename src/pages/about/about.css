@@ -1,0 +1,299 @@
+*{
+
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.about_div{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 25vh;
+    background-color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+.aboutp{
+width: 30%;height: auto;
+line-height: 1.7;   
+}
+.about_text{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: 40vh;
+}
+.texts{
+    width: 30%;height: auto;
+    line-height: 1.7; 
+}
+.texts2{
+    width: 40%;height: auto;
+    line-height: 1.7; 
+}
+.aleks img{
+    width: 100% !important;
+    height: auto;
+    border-radius: 10px 10px 0 0;
+}
+.aleks{
+    width: 370px;
+    height: 620px;
+    padding: 5px;
+    line-height: 2;
+    background-color: #F7F5F5;
+    box-shadow:    0px 4px 4px rgba(0, 0, 0, 0.25);
+    border-radius: 10px;
+}
+.aleks h4 {
+    color: gray;
+
+}
+.aleksey{
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    height: auto;
+    margin-top: 50px;
+    margin-bottom: 50px;
+}
+.strud h1{
+    padding-left: 100px;
+    font-size:50px ;
+}
+
+
+
+.service-wrapper {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  font-family: Arial, sans-serif;
+}
+
+/* Titles */
+.service-title {
+  font-size: 36px;
+  font-weight: 800;
+}
+
+.service-subtitle {
+  font-size: 32px;
+  font-weight: 800;
+  color: #ff2e6c;
+  margin-bottom: 40px;
+}
+
+.client-title {
+  font-size: 36px;
+  font-weight: 800;
+  margin-top: 60px;
+}
+
+.client-title .pink {
+  color: #ff2e6c;
+}
+
+/* Card rows */
+.cards-row {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+/* Card */
+.card {
+  flex: 1;
+  background: #f1f2f4;
+  padding: 25px 30px;
+  border-radius: 10px;
+  position: relative;
+  min-height: 160px;
+}
+
+.card-text {
+  font-size: 15px;
+  line-height: 1.5;
+}
+
+/* Arrow */
+.arrow {
+  position: absolute;
+  right: 20px;
+  bottom: 15px;
+  font-size: 22px;
+  font-weight: bold;
+  opacity: 0.6;
+}
+
+/* ============================
+   1024px (Laptop)
+============================= */
+@media (max-width: 1024px) {
+
+  .about_div {
+    justify-content: space-between;
+    padding: 0 30px;
+  }
+
+  .aboutp {
+    width: 40%;
+  }
+
+  .about_text {
+    padding: 0 30px;
+  }
+
+  .texts, .texts2 {
+    width: 45%;
+  }
+
+  .aleksey {
+    gap: 20px;
+    padding: 0 20px;
+  }
+
+  .aleks {
+    width: 320px;
+    height: auto;
+  }
+
+  .strud h1 {
+    padding-left: 40px;
+    font-size: 42px;
+  }
+
+  /* Service section */
+  .cards-row {
+    gap: 15px;
+  }
+}
+
+
+
+/* ============================
+   780px (Tablet)
+============================= */
+@media (max-width: 780px) {
+
+  .about_div {
+    flex-direction: column;
+    height: auto;
+    gap: 20px;
+    text-align: center;
+  }
+
+  .aboutp {
+    width: 80%;
+  }
+
+  .about_text {
+    flex-direction: column;
+    height: auto;
+    gap: 20px;
+    text-align: center;
+  }
+
+  .texts,
+  .texts2 {
+    width: 90%;
+  }
+
+  .aleksey {
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .aleks {
+    width: 80%;
+    height: auto;
+  }
+
+  .strud h1 {
+    padding-left: 0;
+    text-align: center;
+    font-size: 38px;
+  }
+
+  /* Service section */
+  .cards-row {
+    flex-direction: column;
+  }
+
+  .card {
+    width: 100%;
+  }
+}
+
+
+
+/* ============================
+   420px (Mobile)
+============================= */
+@media (max-width: 420px) {
+
+  .about_div {
+    padding: 20px 10px;
+  }
+
+  .aboutp {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  .about_text {
+    padding: 10px;
+  }
+
+  .texts,
+  .texts2 {
+    width: 100%;
+    font-size: 14px;
+  }
+
+  .aleks {
+    width: 100%;
+    padding: 10px;
+  }
+
+  .aleks h4 {
+    font-size: 16px;
+  }
+
+  .aleksey {
+    margin: 30px 0;
+  }
+
+  .strud h1 {
+    font-size: 30px;
+  }
+
+  /* Service section */
+  .service-title {
+    font-size: 28px;
+  }
+
+  .service-subtitle {
+    font-size: 24px;
+  }
+
+  .client-title {
+    font-size: 28px;
+  }
+
+  .cards-row {
+    flex-direction: column;
+  }
+
+  .card {
+    padding: 20px;
+  }
+
+  .card-text {
+    font-size: 14px;
+  }
+
+  .arrow {
+    font-size: 20px;
+  }
+}
